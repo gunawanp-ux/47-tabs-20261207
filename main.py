@@ -6,7 +6,7 @@ for opening 47 browser tabs to fix a single typo.
 
 import os
 
-LINE = "I opened 47 tabs because the typo could have been load-bearing, and nobody fixes a load-bearing typo without a second opinion from 46 tabs."
+LINE = "I opened 47 tabs because the typo could have been load-bearing, and nobody fixes a load-bearing typo without consulting 46 other tabs first."
 
 
 def main() -> None:
